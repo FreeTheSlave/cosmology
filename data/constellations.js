@@ -26,25 +26,26 @@ window.ATLAS_CONSTELLATIONS = [
     "The lantern can be seen from late January through early March.",
     "Lanterna signifies insight, passage, awareness, perception, and thought.",
     [
-      ["A", 200, 60],
-      ["B", 150, 100],
-      ["C", 250, 100],
-      ["D", 150, 150],
-      ["E", 250, 150],
-      ["F", 150, 270],
-      ["G", 250, 270],
-      ["H", 200, 310],
-      ["I", 200, 100],
-      ["J", 200, 270],
-      ["K", 170, 190],
-      ["L", 230, 190]
+      ["A", 200, 45],
+      ["B", 200, 75],
+      ["C", 165, 95],
+      ["D", 235, 95],
+      ["E", 145, 135],
+      ["F", 255, 135],
+      ["G", 160, 255],
+      ["H", 240, 255],
+      ["I", 180, 285],
+      ["J", 220, 285],
+      ["K", 200, 315],
+      ["L", 200, 95]
     ],
     [
-      ["A","B"], ["A","C"], ["B","C"],
-      ["B","D"], ["C","E"],
-      ["D","E"], ["D","F"], ["E","G"],
-      ["F","G"], ["F","H"], ["G","H"],
-      ["I","J"], ["K","L"]
+      ["A","B"], ["B","C"], ["B","D"],
+      ["C","D"], ["C","E"], ["D","F"],
+      ["E","F"], ["E","G"], ["F","H"],
+      ["G","H"], ["G","I"], ["H","J"],
+      ["I","J"], ["I","K"], ["J","K"],
+      ["L","B"], ["L","I"]
     ]
   ),
 
@@ -309,7 +310,7 @@ window.ATLAS_CONSTELLATIONS = [
     ]
   ),
 
-  // 11. The Hyena
+  // 11. The Hyena — slightly smaller
   makeConstellation(
     "hyena",
     "The Hyena",
@@ -318,16 +319,16 @@ window.ATLAS_CONSTELLATIONS = [
     "The figure of a hyena, with a sloping back and lowered head.",
     "No further symbolism has been recorded.",
     [
-      ["A", 500, 2250],
-      ["B", 575, 2200],
-      ["C", 650, 2225],
-      ["D", 700, 2300],
-      ["E", 660, 2360],
-      ["F", 580, 2375],
-      ["G", 525, 2340],
-      ["H", 465, 2400],
-      ["I", 425, 2450],
-      ["J", 600, 2450]
+      ["A", 506, 2258],
+      ["B", 574, 2213],
+      ["C", 641, 2235],
+      ["D", 686, 2303],
+      ["E", 650, 2358],
+      ["F", 578, 2371],
+      ["G", 529, 2340],
+      ["H", 475, 2394],
+      ["I", 439, 2439],
+      ["J", 596, 2439]
     ],
     [
       ["A","B"], ["B","C"], ["C","D"],
@@ -396,7 +397,7 @@ window.ATLAS_CONSTELLATIONS = [
     ]
   ),
 
-  // 14. The Sleeping Toad
+  // 14. The Sleeping Toad — smaller
   makeConstellation(
     "sleeping-toad",
     "The Sleeping Toad",
@@ -405,18 +406,18 @@ window.ATLAS_CONSTELLATIONS = [
     "The figure of a toad resting with its limbs tucked beneath its body.",
     "No further symbolism has been recorded.",
     [
-      ["A", 3200, 2300],
-      ["B", 3260, 2280],
-      ["C", 3320, 2300],
-      ["D", 3360, 2360],
-      ["E", 3320, 2420],
-      ["F", 3260, 2440],
-      ["G", 3200, 2420],
-      ["H", 3160, 2360],
-      ["I", 3140, 2280],
-      ["J", 3180, 2480],
-      ["K", 3340, 2480],
-      ["L", 3380, 2280]
+      ["A", 3209, 2312],
+      ["B", 3260, 2295],
+      ["C", 3311, 2312],
+      ["D", 3345, 2363],
+      ["E", 3311, 2414],
+      ["F", 3260, 2431],
+      ["G", 3209, 2414],
+      ["H", 3177, 2363],
+      ["I", 3160, 2295],
+      ["J", 3192, 2465],
+      ["K", 3328, 2465],
+      ["L", 3362, 2295]
     ],
     [
       ["A","B"], ["B","C"], ["C","D"],
