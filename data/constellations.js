@@ -26,18 +26,18 @@ window.ATLAS_CONSTELLATIONS = [
     "The lantern can be seen from late January through early March.",
     "Lanterna signifies insight, passage, awareness, perception, and thought.",
     [
-      ["A", 2351, 1451],
-      ["B", 2351, 1481],
-      ["C", 2316, 1501],
-      ["D", 2386, 1501],
-      ["E", 2296, 1541],
-      ["F", 2406, 1541],
-      ["G", 2311, 1661],
-      ["H", 2391, 1661],
-      ["I", 2331, 1691],
-      ["J", 2371, 1691],
-      ["K", 2351, 1721],
-      ["L", 2351, 1501]
+      ["A", 200, 45],
+      ["B", 200, 75],
+      ["C", 165, 95],
+      ["D", 235, 95],
+      ["E", 145, 135],
+      ["F", 255, 135],
+      ["G", 160, 255],
+      ["H", 240, 255],
+      ["I", 180, 285],
+      ["J", 220, 285],
+      ["K", 200, 315],
+      ["L", 200, 95]
     ],
     [
       ["A","B"], ["B","C"], ["B","D"],
@@ -132,13 +132,13 @@ window.ATLAS_CONSTELLATIONS = [
     ]
   ),
 
-  // 5. The Three Towers — elongated pentagons
+  // 5. The Three Towers
   makeConstellation(
     "three-towers",
     "The Three Towers",
     "#a6a6c8",
     "Unrecorded",
-    "Three elongated pentagonal towers standing together: the Tower of Vice, the Tower of Chance, and the Tower of Time.",
+    "Three towers standing together: the Tower of Vice, the Tower of Chance, and the Tower of Time.",
     "Each tower bears its own name: Vice, Chance, and Time.",
     [
       // Tower of Vice
@@ -310,7 +310,7 @@ window.ATLAS_CONSTELLATIONS = [
     ]
   ),
 
-  // 11. The Hyena — slightly smaller
+  // 11. The Hyena
   makeConstellation(
     "hyena",
     "The Hyena",
@@ -397,7 +397,7 @@ window.ATLAS_CONSTELLATIONS = [
     ]
   ),
 
-  // 14. The Sleeping Toad — smaller
+  // 14. The Sleeping Toad
   makeConstellation(
     "sleeping-toad",
     "The Sleeping Toad",
