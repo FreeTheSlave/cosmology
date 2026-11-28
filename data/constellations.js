@@ -25,19 +25,19 @@ window.ATLAS_CONSTELLATIONS = [
     "Insight, passage, awareness, perception, thought",
     "The lantern can be seen from late January through early March.",
     "Lanterna signifies insight, passage, awareness, perception, and thought.",
-   [
-  ["A", 55, 0],
-  ["B", 55, 30],
-  ["C", 20, 50],
-  ["D", 90, 50],
-  ["E", 0, 90],
-  ["F", 110, 90],
-  ["G", 15, 210],
-  ["H", 95, 210],
-  ["I", 35, 240],
-  ["J", 75, 240],
-  ["K", 55, 270],
-  ["L", 55, 50]
+[
+  ["A", 355, 250],
+  ["B", 355, 280],
+  ["C", 320, 300],
+  ["D", 390, 300],
+  ["E", 300, 340],
+  ["F", 410, 340],
+  ["G", 315, 460],
+  ["H", 395, 460],
+  ["I", 335, 490],
+  ["J", 375, 490],
+  ["K", 355, 520],
+  ["L", 355, 300]
 ],
     [
       ["A","B"], ["B","C"], ["B","D"],
